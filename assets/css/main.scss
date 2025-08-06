@@ -1,0 +1,14 @@
+/* main.scss */
+@import './base/reset';
+@import './base/typography';
+
+@import './layout/layout';
+@import './layout/header';
+@import './layout/footer';
+
+@import './layout/blog';
+@import './layout/hero';
+@import './layout/image-blog';
+@import './layout/paragraph';
+@import './layout/authors';
+@import './layout/contact-form';

@@ -1,0 +1,102 @@
+.header {
+  background-color: #f7f7f8;
+  border-bottom: 1px solid #f1f1f3;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 20px 0;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+  }
+
+  .header-left {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    a {
+      color: #262626;
+
+      &:hover {
+        color: #ff9500;
+        transition: color 0.3s ease;
+      }
+    }
+
+    .active {
+      padding: 14px 24px;
+      border-radius: 8px;
+      background-color: #f1f1f3;
+      flex-wrap: wrap;
+    }
+  }
+
+  .botton {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    .Sign-Up {
+      color: #262626;
+
+      &:hover {
+        color: #ff9500;
+        transition: color 0.3s ease;
+      }
+    }
+
+    .log-in {
+      padding: 14px 34px;
+      border-radius: 8px;
+      background-color: #ff9500;
+      color: #fff;
+
+      &:hover {
+        background-color: #e68400;
+        transition: background-color 0.3s ease;
+      }
+    }
+  }
+
+  .icon-header {
+    width: 34px;
+    height: 35px;
+  }
+
+  svg {
+    display: none;
+  }
+
+  @media screen and (max-width: 900px) {
+    .navbar {
+      display: none;
+    }
+
+    svg {
+      display: block;
+    }
+  }
+
+  @media screen and (max-width: 700px) {
+    .botton {
+      gap: 10px;
+
+      .log-in {
+        padding: 12px 20px;
+      }
+    }
+  }
+}
+

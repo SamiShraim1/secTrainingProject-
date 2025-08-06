@@ -1,0 +1,21 @@
+/* <!---- paragraph Blog ----------------> */
+
+.paragraph-main {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 80px;
+  gap: 10px;
+}
+
+.paragraph-main h2 {
+  color: #262626;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.paragraph-main p {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 20px;
+}

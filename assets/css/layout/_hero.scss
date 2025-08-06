@@ -1,0 +1,248 @@
+.hero {
+    padding: 20px 0;
+    margin-bottom: 80px;
+}
+
+.hero .container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .Paragraphs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .Paragraphs h1 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1a1a1a;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 150%;
+    position: relative;
+    border-radius: 11px;
+    border: 1px solid #f1f1f3;
+    background: #fcfcfd;
+    padding: 20px;
+    gap: 10px;
+}
+
+.hero .Paragraphs h1 span {
+    color: #ff9500;
+}
+
+.hero .Paragraphs h1 .svg-1 {
+    position: absolute;
+    left: -35px;
+    top: -30px;
+    width: 50px;
+    height: 45px;
+}
+
+.hero .Paragraphs .svg-2 {
+    height: 62px;
+    width: 62px;
+    box-sizing: content-box;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 6px;
+    background: #fff4e5;
+}
+
+.hero .Paragraphs h2 {
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 150%;
+    padding: 0 30px;
+    width: auto;
+    text-align: center;
+}
+
+.hero .Paragraphs h3 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    text-align: center;
+}
+
+.hero .Paragraphs .botton {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero .Paragraphs .botton a {
+    display: flex;
+    padding: 18px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px;
+}
+
+.hero .Paragraphs .botton a:first-of-type {
+    background: #ff9500;
+    color: #fff;
+}
+
+.hero .Paragraphs .botton a:last-of-type {
+    background: #fff;
+    color: #262626;
+    border: 1px solid #f1f1f3;
+}
+
+.hero .Sponsor {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #f1f1f3;
+    background: #fcfcfd;
+    padding: 20px;
+}
+
+.hero .Sponsor .svg {
+    width: calc((100% - 30px) / 7);
+    border-right: 1px solid #f1f1f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 40px;
+}
+
+.hero .Sponsor .svg:last-of-type {
+    border-right: 1px solid #fcfcfd;
+}
+
+.hero .Sponsor svg {
+    box-sizing: content-box;
+}
+
+.hero .hero-img {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .img {
+    width: 100%;
+    border-radius: 12px;
+    display: flex;
+    object-fit: cover;
+}
+
+.hero .hero-img button {
+    position: absolute;
+    display: flex;
+    background: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    border-style: none;
+    border-radius: 68px;
+}
+
+.hero .hero-img button img {
+    width: 100%;
+}
+
+@media screen and (max-width: 1137px) {
+    .hero .Sponsor .svg {
+        width: calc((100% - 75px) / 6);
+        padding: 30px 30px;
+    }
+}
+
+@media screen and (max-width: 1008px) {
+    .hero .Paragraphs h1 {
+        font-size: 34px;
+    }
+
+    .hero .Paragraphs h2 {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    .hero .Sponsor .svg {
+        width: calc((100% - 75px) / 3);
+    }
+}
+
+@media screen and (max-width: 740px) {
+    .hero .Paragraphs h1 {
+        font-size: 26px;
+        padding: 10px;
+    }
+
+    .hero .Paragraphs h2 {
+        font-size: 17px;
+    }
+
+    .hero .Paragraphs h3 {
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 603px) {
+    .hero .Paragraphs h1 {
+        font-size: 16px;
+    }
+
+    .hero .Paragraphs h2 {
+        font-size: 11px;
+    }
+
+    .hero .Paragraphs h3 {
+        font-size: 10px;
+    }
+
+    .hero .Sponsor .svg {
+        width: calc((100% - 10px) / 2.5);
+        padding: 16px 16px;
+    }
+}
+
+@media screen and (max-width: 471px) {
+    .hero .Paragraphs .botton {
+        gap: 10px;
+    }
+
+    .hero .Paragraphs h1 {
+        font-size: 13px;
+        gap: 5px;
+    }
+
+    .hero .Paragraphs .botton a {
+        font-size: 12px;
+        padding: 14px 2px;
+    }
+
+    .hero .Paragraphs .svg-2 {
+        width: 24px;
+        height: 24px;
+        padding: 5px;
+    }
+
+    .hero .Paragraphs h1 .svg-1 {
+        width: 30px;
+        height: 30px;
+        left: -27px;
+        top: -23px;
+    }
+
+    .hero .hero-img button img {
+        width: 34px;
+        height: 34px;
+    }
+}
